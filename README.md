@@ -35,6 +35,11 @@
   * **Android:** Open Chrome in **Pop-up View / Floating Window** right over Minecraft so you never have to switch screens back and forth!
   * **PC:** Tap **Pop Out** to float an always-on-top mini window over your game.
 
+### 🖼️ Image to Pixel Art & Map Art Converter
+* Drop or upload any **PNG, JPG, WEBP, or GIF** image to turn it straight into a ready-to-build Bedrock blueprint.
+* Choose **Standing Wall (`X × Y`)** or **Flat Map Art (`X × Z`)** with quick presets (`32`, `64`, `96`, `128×128 1×1 Map`, `256×256 2×2 Map`) and custom sizes up to `256×256`.
+* Includes **6 vanilla block palettes** (All Survival, Concrete + Wool + Terracotta, Concrete Only, Wool Only, Terracotta Only, Easy Survival), **Smooth Dithering**, **Skip Transparent Background**, **Brightness/Contrast** sliders, and a live block + materials preview.
+
 ### 🌍 Cross-World Vault & Sync (World A → World B)
 * Save and organize all your builds in the **Cross-World Vault** (with search, world tags, and JSON backups).
 * Export a ready-to-install **Synced `.mcaddon`** (containing both the v1.83.10 Behavior Pack + Resource Pack and all your checked blueprints) to move mega-builds between worlds in one tap.
